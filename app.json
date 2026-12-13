@@ -1,0 +1,10 @@
+{
+  "name": "findest",
+  "label": "Findest",
+  "version": 1,
+  "language": "en",
+  "theme": "#007AFF",
+  "description": "Findest reads every email attachment with AI, renames it (type, sender, date) and files it in Google Drive, OneDrive or Dropbox. Watch archived documents, or send any file to Findest to be filed.",
+  "countries": null,
+  "audience": "global"
+}

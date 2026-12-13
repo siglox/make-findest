@@ -1,0 +1,20 @@
+{
+  "url": "https://rlarmblikgtxmqlertzg.supabase.co/functions/v1/public-api/me",
+  "headers": {
+    "Authorization": "Bearer {{parameters.apiKey}}"
+  },
+  "response": {
+    "metadata": {
+      "type": "email",
+      "value": "{{body.email}}"
+    },
+    "error": {
+      "message": "[{{statusCode}}] {{body.error}}"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.authorization"
+    ]
+  }
+}

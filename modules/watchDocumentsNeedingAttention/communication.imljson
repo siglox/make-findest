@@ -1,0 +1,20 @@
+{
+  "url": "/documents",
+  "method": "GET",
+  "qs": {
+    "limit": 100
+  },
+  "response": {
+    "iterate": {
+      "container": "{{body.documents}}",
+      "condition": "{{contains(['no_rule','failed','plan_limit','needs_review']; item.status)}}"
+    },
+    "output": "{{item}}",
+    "trigger": {
+      "id": "{{item.id}}",
+      "date": "{{item.updated_at}}",
+      "type": "date",
+      "order": "desc"
+    }
+  }
+}

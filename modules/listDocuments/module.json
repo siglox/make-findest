@@ -1,0 +1,7 @@
+{
+  "name": "listDocuments",
+  "label": "List Documents",
+  "description": "Lists your latest documents, optionally by status.",
+  "typeId": "search",
+  "connection": "apikey"
+}

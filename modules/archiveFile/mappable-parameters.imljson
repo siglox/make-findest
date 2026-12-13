@@ -1,0 +1,25 @@
+[
+  {
+    "name": "fileName",
+    "type": "filename",
+    "label": "File name",
+    "required": true,
+    "semantic": "file:name"
+  },
+  {
+    "name": "data",
+    "type": "buffer",
+    "label": "Data",
+    "required": true,
+    "semantic": "file:data",
+    "help": "PDF, image (PNG, JPG, WEBP, HEIC), .docx, .xlsx, .txt or .csv, up to 25 MB."
+  },
+  {
+    "name": "ruleId",
+    "type": "select",
+    "label": "Rule",
+    "required": false,
+    "options": "rpc://listRules",
+    "help": "Leave empty and the AI picks the rule that fits; choose one to always file into that rule's folder."
+  }
+]

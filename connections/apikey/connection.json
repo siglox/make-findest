@@ -1,0 +1,5 @@
+{
+  "name": "apikey",
+  "label": "Findest API key",
+  "type": "apikey"
+}

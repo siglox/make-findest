@@ -1,0 +1,7 @@
+{
+  "name": "getDocument",
+  "label": "Get a Document",
+  "description": "Gets a document by its Findest ID, for example to read the final status and cloud link of a file you just sent.",
+  "typeId": "action",
+  "connection": "apikey"
+}

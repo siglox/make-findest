@@ -1,0 +1,16 @@
+{
+  "name": "make-findest",
+  "version": "1.0.0",
+  "description": "Findest custom app for Make, deployed from this repository.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/siglox/make-findest.git" },
+  "scripts": {
+    "check": "node scripts/deploy.mjs --check",
+    "deploy": "node scripts/deploy.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@makehq/sdk": "1.21.0" }
+}

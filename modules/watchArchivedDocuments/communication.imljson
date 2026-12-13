@@ -1,0 +1,18 @@
+{
+  "url": "/documents",
+  "method": "GET",
+  "qs": {
+    "status": "uploaded",
+    "limit": "{{ifempty(parameters.limit; 50)}}"
+  },
+  "response": {
+    "iterate": "{{body.documents}}",
+    "output": "{{item}}",
+    "trigger": {
+      "id": "{{item.id}}",
+      "date": "{{item.updated_at}}",
+      "type": "date",
+      "order": "desc"
+    }
+  }
+}

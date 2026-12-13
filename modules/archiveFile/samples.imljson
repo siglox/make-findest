@@ -1,0 +1,15 @@
+{
+  "id": "312f9bae-58ff-4f7a-839a-0f3f4260c247",
+  "filename": "factura_0457.pdf",
+  "final_name": null,
+  "doc_type": "Invoice",
+  "summary": "Electricity invoice 0457 from Iberdrola for 84.20 EUR",
+  "status": "pending",
+  "error": null,
+  "provider": null,
+  "folder_name": null,
+  "web_link": null,
+  "source": "api",
+  "created_at": "2026-10-03T09:12:44.000Z",
+  "updated_at": "2026-10-03T09:13:02.000Z"
+}

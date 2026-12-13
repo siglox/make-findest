@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Triggers",
+    "modules": [
+      "watchArchivedDocuments",
+      "watchDocumentsNeedingAttention"
+    ]
+  },
+  {
+    "label": "Actions",
+    "modules": [
+      "archiveFile",
+      "getDocument"
+    ]
+  },
+  {
+    "label": "Searches",
+    "modules": [
+      "listDocuments"
+    ]
+  }
+]

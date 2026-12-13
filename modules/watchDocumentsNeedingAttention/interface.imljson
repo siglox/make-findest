@@ -1,0 +1,67 @@
+[
+  {
+    "name": "id",
+    "type": "text",
+    "label": "Document ID"
+  },
+  {
+    "name": "filename",
+    "type": "text",
+    "label": "Original file name"
+  },
+  {
+    "name": "final_name",
+    "type": "text",
+    "label": "File name in your cloud"
+  },
+  {
+    "name": "doc_type",
+    "type": "text",
+    "label": "Document type"
+  },
+  {
+    "name": "summary",
+    "type": "text",
+    "label": "Summary"
+  },
+  {
+    "name": "status",
+    "type": "text",
+    "label": "Status"
+  },
+  {
+    "name": "error",
+    "type": "text",
+    "label": "Error"
+  },
+  {
+    "name": "provider",
+    "type": "text",
+    "label": "Cloud"
+  },
+  {
+    "name": "folder_name",
+    "type": "text",
+    "label": "Folder"
+  },
+  {
+    "name": "web_link",
+    "type": "url",
+    "label": "Link to the file"
+  },
+  {
+    "name": "source",
+    "type": "text",
+    "label": "Source"
+  },
+  {
+    "name": "created_at",
+    "type": "date",
+    "label": "Received at"
+  },
+  {
+    "name": "updated_at",
+    "type": "date",
+    "label": "Last updated at"
+  }
+]

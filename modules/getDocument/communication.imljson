@@ -1,0 +1,7 @@
+{
+  "url": "/documents/{{encodeURL(parameters.id)}}",
+  "method": "GET",
+  "response": {
+    "output": "{{body.document}}"
+  }
+}

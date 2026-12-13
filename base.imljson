@@ -1,0 +1,16 @@
+{
+  "baseUrl": "https://rlarmblikgtxmqlertzg.supabase.co/functions/v1/public-api",
+  "headers": {
+    "Authorization": "Bearer {{connection.apiKey}}"
+  },
+  "response": {
+    "error": {
+      "message": "[{{statusCode}}] {{body.error}}"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.authorization"
+    ]
+  }
+}
