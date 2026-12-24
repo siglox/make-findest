@@ -2,7 +2,7 @@
   {
     "name": "apiKey",
     "type": "password",
-    "label": "API Key",
+    "label": "API key",
     "required": true,
     "help": "Create one in Findest under **Integrations → API keys** ([app.findest.site](https://app.findest.site)). It starts with `fk_live_` and is shown only once."
   }

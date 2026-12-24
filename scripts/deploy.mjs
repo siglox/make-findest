@@ -12,7 +12,7 @@ import { Make } from '@makehq/sdk';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const VERSION = 1;
-const TYPE_IDS = { trigger: 1, action: 4, search: 9 };
+const TYPE_IDS = { trigger: 1, action: 4, search: 9, universal: 12 };
 // File name in this repository -> section name in the Make API.
 const MODULE_SECTIONS = {
   communication: 'api',

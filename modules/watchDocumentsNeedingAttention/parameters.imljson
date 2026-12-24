@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "name": "limit",
+    "type": "uinteger",
+    "label": "Limit",
+    "help": "Maximum number of documents processed in one run.",
+    "default": 10,
+    "required": true,
+    "validate": {
+      "min": 1,
+      "max": 200
+    }
+  }
+]

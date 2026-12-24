@@ -1,14 +1,8 @@
 {
-  "url": "/documents",
-  "method": "GET",
-  "qs": {
-    "status": "uploaded",
-    "limit": "{{ifempty(parameters.limit; 50)}}"
-  },
   "response": {
-    "iterate": "{{body.documents}}",
+    "limit": 200,
     "output": {
-      "label": "{{item.filename}} — {{formatDate(item.updated_at; 'YYYY-MM-DD HH:mm')}}",
+      "label": "{{item.filename}}",
       "date": "{{item.updated_at}}"
     }
   }

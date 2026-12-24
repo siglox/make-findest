@@ -1,16 +1,8 @@
 {
-  "url": "/documents",
-  "method": "GET",
-  "qs": {
-    "limit": 100
-  },
   "response": {
-    "iterate": {
-      "container": "{{body.documents}}",
-      "condition": "{{contains(['no_rule','failed','plan_limit','needs_review']; item.status)}}"
-    },
+    "limit": 200,
     "output": {
-      "label": "{{item.filename}} — {{formatDate(item.updated_at; 'YYYY-MM-DD HH:mm')}}",
+      "label": "{{item.filename}}",
       "date": "{{item.updated_at}}"
     }
   }

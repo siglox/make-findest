@@ -2,6 +2,7 @@
   "url": "/rules",
   "method": "GET",
   "response": {
+    "limit": 300,
     "iterate": "{{body.rules}}",
     "output": {
       "label": "{{item.name}}",

@@ -3,9 +3,10 @@
 [Findest](https://findest.site) files your email attachments and documents in
 Google Drive, OneDrive or Dropbox. This is its Make custom app.
 
-- **Triggers:** Watch Archived Documents, Watch Documents Needing Attention.
-- **Actions:** Archive a File, Get a Document.
-- **Search:** List Documents.
+- **Triggers:** Watch archived documents, Watch documents needing attention.
+- **Actions:** Archive a file, Get a document.
+- **Search:** Search documents.
+- **Universal:** Make an API call.
 
 Connect it with a Findest API key, created in [the app](https://app.findest.site)
 under **Integrations → API keys**.

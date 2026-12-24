@@ -7,16 +7,17 @@
     ]
   },
   {
-    "label": "Actions",
+    "label": "Documents",
     "modules": [
-      "archiveFile",
-      "getDocument"
+      "searchDocuments",
+      "getDocument",
+      "archiveFile"
     ]
   },
   {
-    "label": "Searches",
+    "label": "Other",
     "modules": [
-      "listDocuments"
+      "makeApiCall"
     ]
   }
 ]

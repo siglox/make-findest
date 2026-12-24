@@ -1,7 +1,7 @@
 {
   "name": "watchArchivedDocuments",
-  "label": "Watch Archived Documents",
-  "description": "Triggers when Findest files an email attachment (or a file you sent) into Google Drive, OneDrive or Dropbox.",
+  "label": "Watch archived documents",
+  "description": "Triggers when Findest files an email attachment, or a file you sent, into Google Drive, OneDrive or Dropbox.",
   "typeId": "trigger",
   "connection": "apikey"
 }

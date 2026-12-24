@@ -1,6 +1,6 @@
 {
   "name": "archiveFile",
-  "label": "Archive a File",
+  "label": "Archive a file",
   "description": "Sends a file to Findest. Its AI reads the document, renames it and files it in the cloud folder of the rule that matches.",
   "typeId": "action",
   "connection": "apikey"
