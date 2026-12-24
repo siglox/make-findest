@@ -1,0 +1,17 @@
+{
+  "url": "/documents",
+  "method": "GET",
+  "qs": {
+    "status": "{{ifempty(parameters.status, undefined)}}",
+    "limit": 200
+  },
+  "response": {
+    "limit": "{{parameters.limit}}",
+    "iterate": "{{body.documents}}",
+    "output": {
+      "{{...}}": "{{omit(item, 'destination', 'created_at', 'updated_at')}}",
+      "created_at": "{{parseDate(item.created_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}",
+      "updated_at": "{{parseDate(item.updated_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}"
+    }
+  }
+}

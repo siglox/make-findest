@@ -42,8 +42,8 @@ const creations = (calls) => calls.filter((c) => c.method === 'POST').length;
 test('first run creates everything, the second one creates nothing', async () => {
   const { calls, state, make } = fakeMake();
   assert.strictEqual(await deploy(make, { log: () => {} }), 'findest-x1');
-  assert.strictEqual(state.modules.length, 5);
-  assert.strictEqual(creations(calls), 1 + 1 + 1 + 5); // app, connection, RPC, modules
+  assert.strictEqual(state.modules.length, 6);
+  assert.strictEqual(creations(calls), 1 + 1 + 1 + 6); // app, connection, RPC, modules
   const before = calls.length;
   await deploy(make, { log: () => {} });
   assert.strictEqual(creations(calls.slice(before)), 0);
@@ -53,7 +53,7 @@ test('first run creates everything, the second one creates nothing', async () =>
 test('every module is linked to the connection and gets its request', async () => {
   const { calls, make } = fakeMake();
   await deploy(make, { log: () => {} });
-  for (const id of ['archiveFile', 'getDocument', 'listDocuments', 'watchArchivedDocuments', 'watchDocumentsNeedingAttention']) {
+  for (const id of ['archiveFile', 'getDocument', 'searchDocuments', 'makeApiCall', 'watchArchivedDocuments', 'watchDocumentsNeedingAttention']) {
     const link = calls.find((c) => c.method === 'PATCH' && c.path.endsWith(`/modules/${id}`));
     assert.strictEqual(JSON.parse(link.body).connection, 'findest-x1', id);
     assert.ok(calls.some((c) => c.method === 'PUT' && c.path.endsWith(`/modules/${id}/api`)), id);

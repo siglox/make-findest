@@ -1,6 +1,6 @@
 {
   "name": "watchDocumentsNeedingAttention",
-  "label": "Watch Documents Needing Attention",
+  "label": "Watch documents needing attention",
   "description": "Triggers when an attachment could not be filed: no rule matched, it failed, it hit the plan limit or it waits for review.",
   "typeId": "trigger",
   "connection": "apikey"

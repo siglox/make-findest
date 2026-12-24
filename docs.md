@@ -11,9 +11,10 @@ Create an API key in [Findest](https://app.findest.site) under
 
 ## Modules
 
-- **Watch Archived Documents**: a document was filed in your cloud.
-- **Watch Documents Needing Attention**: no rule matched, it failed, it hit the
+- **Watch archived documents**: a document was filed in your cloud.
+- **Watch documents needing attention**: no rule matched, it failed, it hit the
   plan limit or it waits for review.
-- **Archive a File**: send a file (up to 25 MB) to be classified and filed.
-- **Get a Document**: one document by its ID.
-- **List Documents**: your latest documents, optionally by status.
+- **Archive a file**: send a file (up to 25 MB) to be classified and filed.
+- **Get a document**: one document by its ID.
+- **Search documents**: your latest documents, optionally by status.
+- **Make an API call**: any other request to the Findest API, with your connection.

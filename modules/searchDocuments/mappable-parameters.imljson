@@ -1,0 +1,45 @@
+[
+  {
+    "name": "status",
+    "type": "select",
+    "label": "Status",
+    "required": false,
+    "options": [
+      {
+        "label": "Archived",
+        "value": "uploaded"
+      },
+      {
+        "label": "No rule matched",
+        "value": "no_rule"
+      },
+      {
+        "label": "Failed",
+        "value": "failed"
+      },
+      {
+        "label": "Needs review",
+        "value": "needs_review"
+      },
+      {
+        "label": "Plan limit reached",
+        "value": "plan_limit"
+      },
+      {
+        "label": "Pending",
+        "value": "pending"
+      }
+    ]
+  },
+  {
+    "name": "limit",
+    "type": "uinteger",
+    "label": "Limit",
+    "help": "Maximum number of documents returned. Findest gives access to the latest 200.",
+    "default": 10,
+    "validate": {
+      "min": 1,
+      "max": 200
+    }
+  }
+]

@@ -2,19 +2,24 @@
   "url": "/documents",
   "method": "GET",
   "qs": {
-    "limit": 100
+    "limit": 200
   },
   "response": {
+    "limit": "{{parameters.limit}}",
     "iterate": {
       "container": "{{body.documents}}",
-      "condition": "{{contains(['no_rule','failed','plan_limit','needs_review']; item.status)}}"
+      "condition": "{{item.status === 'no_rule' || item.status === 'failed' || item.status === 'plan_limit' || item.status === 'needs_review'}}"
     },
-    "output": "{{item}}",
+    "output": {
+      "{{...}}": "{{omit(item, 'destination', 'created_at', 'updated_at')}}",
+      "created_at": "{{parseDate(item.created_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}",
+      "updated_at": "{{parseDate(item.updated_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}"
+    },
     "trigger": {
       "id": "{{item.id}}",
       "date": "{{item.updated_at}}",
       "type": "date",
-      "order": "desc"
+      "order": "unordered"
     }
   }
 }

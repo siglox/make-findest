@@ -1,5 +1,5 @@
 {
-  "baseUrl": "https://rlarmblikgtxmqlertzg.supabase.co/functions/v1/public-api",
+  "baseUrl": "https://api.findest.site/v1",
   "headers": {
     "Authorization": "Bearer {{connection.apiKey}}"
   },

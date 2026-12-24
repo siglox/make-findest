@@ -9,9 +9,13 @@
         "filename": "{{parameters.fileName}}"
       }
     },
-    "rule_id": "{{ifempty(parameters.ruleId; '')}}"
+    "rule_id": "{{ifempty(parameters.ruleId, '')}}"
   },
   "response": {
-    "output": "{{body.document}}"
+    "output": {
+      "{{...}}": "{{omit(body.document, 'destination', 'created_at', 'updated_at')}}",
+      "created_at": "{{parseDate(body.document.created_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}",
+      "updated_at": "{{parseDate(body.document.updated_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}"
+    }
   }
 }

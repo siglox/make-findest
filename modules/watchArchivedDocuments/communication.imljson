@@ -3,11 +3,16 @@
   "method": "GET",
   "qs": {
     "status": "uploaded",
-    "limit": "{{ifempty(parameters.limit; 50)}}"
+    "limit": 200
   },
   "response": {
+    "limit": "{{parameters.limit}}",
     "iterate": "{{body.documents}}",
-    "output": "{{item}}",
+    "output": {
+      "{{...}}": "{{omit(item, 'destination', 'created_at', 'updated_at')}}",
+      "created_at": "{{parseDate(item.created_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}",
+      "updated_at": "{{parseDate(item.updated_at, 'YYYY-MM-DDTHH:mm:ss', 'UTC')}}"
+    },
     "trigger": {
       "id": "{{item.id}}",
       "date": "{{item.updated_at}}",
